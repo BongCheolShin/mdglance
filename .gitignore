@@ -1,0 +1,54 @@
+# Dependencies
+node_modules/
+.pnp
+.pnp.js
+
+# Production / Bundles
+dist/
+dist-desktop/
+build/
+out/
+release/
+.vite/
+
+# Tauri & Rust build artifacts
+src-tauri/target/
+src-tauri/gen/
+target/
+*.rs.bk
+
+# Binaries & Installers
+*.dmg
+*.app/
+*.exe
+*.msi
+*.deb
+*.rpm
+*.AppImage
+*.apk
+*.aab
+*.ipa
+
+# Logs & Test coverage
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+coverage/
+*.log
+
+# Environment & Local files
+.env
+.env.local
+.env.*.local
+
+# OS & Editor artifacts
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+.vscode/*
+!.vscode/extensions.json
+!.vscode/settings.json
+.idea/

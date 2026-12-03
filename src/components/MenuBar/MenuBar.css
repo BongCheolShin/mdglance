@@ -1,0 +1,122 @@
+/* =======================================
+   Windows / Native Style In-App MenuBar
+   ======================================= */
+
+.app-menubar {
+  display: flex;
+  align-items: center;
+  height: 26px;
+  background-color: var(--bg-secondary);
+  border-bottom: 1px solid var(--border-color);
+  padding: 0 6px;
+  user-select: none;
+  font-family: var(--font-sans);
+  font-size: 12px;
+  flex-shrink: 0;
+  position: relative;
+  z-index: 100;
+}
+
+.menubar-item-wrapper {
+  position: relative;
+}
+
+.menubar-btn {
+  display: inline-flex;
+  align-items: center;
+  height: 22px;
+  padding: 0 8px;
+  background: transparent;
+  border: none;
+  border-radius: 4px;
+  color: var(--text-secondary);
+  font-size: 12px;
+  cursor: pointer;
+  outline: none;
+  transition: background-color 0.1s ease, color 0.1s ease;
+}
+
+.menubar-btn u {
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+
+.menubar-btn:hover {
+  background-color: var(--bg-hover);
+  color: var(--text-primary);
+}
+
+.menubar-btn.active {
+  background-color: var(--bg-active);
+  color: var(--accent-color);
+  font-weight: 500;
+}
+
+/* Dropdown Menu */
+.menubar-dropdown {
+  position: absolute;
+  top: 100%;
+  left: 0;
+  min-width: 230px;
+  background-color: var(--bg-secondary);
+  border: 1px solid var(--border-color);
+  border-radius: 6px;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.22);
+  padding: 4px;
+  z-index: 1000;
+  animation: menubarFadeIn 0.12s ease-out;
+}
+
+@keyframes menubarFadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(-3px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.menubar-action {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+  padding: 6px 10px;
+  background: transparent;
+  border: none;
+  border-radius: 4px;
+  color: var(--text-primary);
+  font-size: 12px;
+  text-align: left;
+  cursor: pointer;
+  outline: none;
+  transition: background-color 0.08s ease, color 0.08s ease;
+}
+
+.menubar-action:hover:not(:disabled) {
+  background-color: var(--bg-hover);
+  color: var(--accent-color);
+}
+
+.menubar-action:disabled {
+  opacity: 0.4;
+  cursor: not-allowed;
+}
+
+.menubar-action kbd {
+  font-family: var(--font-mono);
+  font-size: 11px;
+  color: var(--text-muted);
+  background: transparent;
+  padding: 0;
+  margin-left: 18px;
+  border: none;
+}
+
+.menubar-separator {
+  height: 1px;
+  background-color: var(--border-color);
+  margin: 4px 0;
+}
